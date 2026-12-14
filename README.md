@@ -2,6 +2,8 @@
 
 I’m Saad. I work on **backend systems and AI evaluation** with Python, PostgreSQL and TypeScript. I’m interested in early-stage teams where I can follow a feature from the checkout screen down to the database.
 
+**[Explore my portfolio ↗](https://saadtsx.github.io/)** · Replay a worker crash, inspect failed evaluations or try the support classifier in your browser.
+
 | Project | Question I tested | Evidence |
 | --- | --- | --- |
 | [Ajeeb](https://github.com/saadtsx/ajeeb-platform) | Can a slow refresh move a delivered order backwards? | [PostgreSQL replay](https://github.com/saadtsx/ajeeb-platform/blob/main/apps/web/docs/order-replay.json) |
