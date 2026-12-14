@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="244" viewBox="0 0 1100 244" role="img" aria-labelledby="title">
+  <title id="title">Saad — Python backends and AI evaluation. A delivery is retried after a worker crash.</title>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.25" fill="#46505d"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="244" rx="18" fill="#101822"/>
+  <rect x="484" y="10" width="606" height="224" fill="url(#dots)"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#f6f4eb">
+    <text x="44" y="132" font-weight="700" font-size="122" letter-spacing="-9">saad<tspan fill="#ceff62">.</tspan></text>
+    <text x="52" y="192" font-size="28" letter-spacing="-.7">Python backends &amp; AI evaluation</text>
+  </g>
+  <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#ceff62" d="M540 99H660L731 170H875L946 99H1030"/>
+    <path stroke="#ff895f" stroke-dasharray="7 14" d="M660 99H804"/>
+    <path stroke="#ff895f" d="m798 86 26 26m0-26-26 26"/>
+    <g fill="#101822" stroke="#ceff62"><circle cx="540" cy="99" r="12"/><circle cx="759" cy="170" r="12"/></g>
+    <rect x="1012" y="81" width="36" height="36" rx="7" fill="#ceff62" stroke="#ceff62"/>
+    <path stroke="#101822" stroke-width="5" d="m1020 99 7 7 13-15"/>
+  </g>
+  <g font-family="monospace" font-size="17" letter-spacing="1.4" fill="#ceff62">
+    <text x="523" y="65">ENQUEUE</text><text x="777" y="65" fill="#ff895f">CRASH</text>
+    <text x="734" y="212">RETRY</text><text x="982" y="65">ACK</text>
+  </g>
+</svg>
