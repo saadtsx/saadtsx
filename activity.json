@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://github.com/stanford-crfm/helm/pull/4399",
+    "title": "Recognize a single boxed final option in GPQA and MMLU-Pro scoring",
+    "state": "open",
+    "created": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/dreamshiftdev/dreamshift/pull/3131",
+    "title": "Provider fallback: read \u201c820 milliseconds\u201d as 820 ms instead of 820 minutes",
+    "state": "merged",
+    "created": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/terrierteam/ir_measures/pull/107",
+    "title": "Ignore run-only queries when scoring runtime measures",
+    "state": "open",
+    "created": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/qdrant/fastembed/pull/1005",
+    "title": "Check MUVERA input shapes before centering under python -O",
+    "state": "open",
+    "created": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/huggingface/evaluate/pull/924",
+    "title": "Handle single-feature inputs in the Mahalanobis metric",
+    "state": "open",
+    "created": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/mjpost/sacrebleu/pull/326",
+    "title": "Preserve small smoothing values in BLEU signatures",
+    "state": "open",
+    "created": "2026-12-14"
+  }
+]
