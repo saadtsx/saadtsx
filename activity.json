@@ -1,5 +1,11 @@
 [
   {
+    "url": "https://github.com/huggingface/evaluate/pull/924",
+    "title": "Handle single-feature inputs in the Mahalanobis metric",
+    "state": "open",
+    "created": "2026-12-14"
+  },
+  {
     "url": "https://github.com/stanford-crfm/helm/pull/4399",
     "title": "Recognize a single boxed final option in GPQA and MMLU-Pro scoring",
     "state": "open",
@@ -20,12 +26,6 @@
   {
     "url": "https://github.com/qdrant/fastembed/pull/1005",
     "title": "Check MUVERA input shapes before centering under python -O",
-    "state": "open",
-    "created": "2026-12-14"
-  },
-  {
-    "url": "https://github.com/huggingface/evaluate/pull/924",
-    "title": "Handle single-feature inputs in the Mahalanobis metric",
     "state": "open",
     "created": "2026-12-14"
   },
