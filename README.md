@@ -13,11 +13,11 @@ I replayed 101 queued replies against a local HTTP server using Inngest's Python
 
 | Project | Change | Status |
 | --- | --- | --- |
+| [fastembed #1005](https://github.com/qdrant/fastembed/pull/1005) | Check MUVERA input shapes before centering under python -O | open |
 | [evaluate #924](https://github.com/huggingface/evaluate/pull/924) | Handle single-feature inputs in the Mahalanobis metric | open |
 | [helm #4399](https://github.com/stanford-crfm/helm/pull/4399) | Recognize a single boxed final option in GPQA and MMLU-Pro scoring | open |
 | [dreamshift #3131](https://github.com/dreamshiftdev/dreamshift/pull/3131) | Provider fallback: read “820 milliseconds” as 820 ms instead of 820 minutes | merged |
 | [ir\_measures #107](https://github.com/terrierteam/ir_measures/pull/107) | Ignore run-only queries when scoring runtime measures | open |
-| [fastembed #1005](https://github.com/qdrant/fastembed/pull/1005) | Check MUVERA input shapes before centering under python -O | open |
 | [sacrebleu #326](https://github.com/mjpost/sacrebleu/pull/326) | Preserve small smoothing values in BLEU signatures | open |
 
 [90-day view](https://saadtsx.github.io/#contributions) · [All public PRs](https://github.com/pulls?q=is%3Apr+author%3Asaadtsx+is%3Apublic) · [Daily checks](https://github.com/saadtsx/saadtsx/actions/workflows/field-notes.yml)

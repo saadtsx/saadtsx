@@ -1,5 +1,11 @@
 [
   {
+    "url": "https://github.com/qdrant/fastembed/pull/1005",
+    "title": "Check MUVERA input shapes before centering under python -O",
+    "state": "open",
+    "created": "2026-12-14"
+  },
+  {
     "url": "https://github.com/huggingface/evaluate/pull/924",
     "title": "Handle single-feature inputs in the Mahalanobis metric",
     "state": "open",
@@ -20,12 +26,6 @@
   {
     "url": "https://github.com/terrierteam/ir_measures/pull/107",
     "title": "Ignore run-only queries when scoring runtime measures",
-    "state": "open",
-    "created": "2026-12-14"
-  },
-  {
-    "url": "https://github.com/qdrant/fastembed/pull/1005",
-    "title": "Check MUVERA input shapes before centering under python -O",
     "state": "open",
     "created": "2026-12-14"
   },
